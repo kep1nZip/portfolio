@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { certificates } from "@/data/certificates";
 
 export const CertificatesSection = () => {
@@ -19,33 +20,56 @@ export const CertificatesSection = () => {
         </p>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {certificates.map((certificate) => (
-            <article
-              key={certificate.title}
-              className="overflow-hidden border border-border bg-card"
-            >
-              <img
-                src={certificate.image}
-                alt={certificate.title}
-                className="w-full aspect-[4/3] object-cover"
-                loading="lazy"
-              />
+          {certificates.map((certificate) => {
+            const hasLink = Boolean(certificate.driveUrl && certificate.driveUrl !== "#");
+            const CardWrapper = hasLink ? "a" : "article";
+            const linkProps = hasLink
+              ? {
+                  href: certificate.driveUrl,
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                }
+              : {};
 
-              <div className="p-5">
-                <h3 className="font-semibold text-lg">
-                  {certificate.title}
-                </h3>
+            return (
+              <CardWrapper
+                key={certificate.title}
+                {...linkProps}
+                className="group block overflow-hidden border border-border bg-card card-hover"
+              >
+                <div className="overflow-hidden">
+                  <img
+                    src={certificate.image}
+                    alt={certificate.title}
+                    className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
 
-                <p className="text-sm text-foreground/70 mt-1">
-                  {certificate.issuer}
-                </p>
+                <div className="p-5">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-semibold text-lg group-hover:text-primary transition-colors">
+                      {certificate.title}
+                    </h3>
+                    {hasLink && (
+                      <ArrowUpRight
+                        size={18}
+                        className="shrink-0 text-primary mt-1 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      />
+                    )}
+                  </div>
 
-                <p className="text-xs uppercase tracking-wider text-primary mt-3">
-                  {certificate.year}
-                </p>
-              </div>
-            </article>
-          ))}
+                  <p className="text-sm text-foreground/70 mt-1">
+                    {certificate.issuer}
+                  </p>
+
+                  <p className="text-xs uppercase tracking-wider text-primary mt-3">
+                    {certificate.year}
+                  </p>
+                </div>
+              </CardWrapper>
+            );
+          })}
         </div>
       </div>
     </section>
