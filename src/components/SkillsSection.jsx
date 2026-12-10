@@ -8,10 +8,13 @@ const skills = [
   { name: "JavaScript", icon: "/logos/javascript.png", category: "frontend" },
   { name: "React", icon: "/logos/react.png", category: "frontend" },
   { name: "Tailwind CSS", icon: "/logos/tailwind.png", category: "frontend" },
-  { name: "MongoDB", icon: "/logos/mongodb.png", category: "backend" },
-  { name: "MySQL", icon: "/logos/sql.png", category: "backend" },
-  { name: "C++", icon: "/logos/cpp.png", category: "backend" },
+  { name: "Python", icon: "/logos/python.png", category: "backend" },
+  { name: "Java", icon: "/logos/java.png", category: "backend" },
+  { name: "Spring Boot", icon: "/logos/springboot.png", category: "backend" },
   { name: "Go-Language", icon: "/logos/golang.png", category: "backend" },
+  { name: "C++", icon: "/logos/cpp.png", category: "backend" },
+  { name: "MySQL", icon: "/logos/sql.png", category: "backend" },
+  { name: "MongoDB", icon: "/logos/mongodb.png", category: "backend" },
   { name: "Figma", icon: "/logos/figma.png", category: "tools" },
   { name: "Microsoft Office 365", icon: "/logos/365.png", category: "tools" },
 ];
@@ -29,7 +32,7 @@ export const SkillsSection = () => {
       <div className="container">
         <div className="mb-12 md:flex md:items-end md:justify-between">
           <div>
-            <p className="section-label">02 / Expertise</p>
+            <p className="section-label">03 / Expertise</p>
             <h2 className="mt-4 text-4xl font-bold md:text-5xl">
               Tools I <span className="serif font-semibold text-primary">work with.</span>
             </h2>

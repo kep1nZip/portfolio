@@ -13,7 +13,7 @@ export const FirstSection = () => {
               transition={{ duration: 0.6 }}
               className="section-label mb-6"
             >
-              Front-end Developer · UI/UX Designer
+              Full-Stack &amp; Frontend Developer · UI/UX Designer
             </motion.p>
 
             <motion.h1
@@ -34,7 +34,7 @@ export const FirstSection = () => {
               transition={{ duration: 0.7, delay: 0.18 }}
               className="mt-7 max-w-2xl text-base leading-7 text-foreground/65 md:text-lg"
             >
-              I build responsive and user-focused web experiences using React, Tailwind CSS, and modern web technologies.
+              Informatics undergraduate at Telkom University building user-focused web applications and practical software systems with React, JavaScript, Spring Boot, Go, and Python.
             </motion.p>
 
             <motion.div
@@ -54,7 +54,22 @@ export const FirstSection = () => {
               >
                 Download CV
               </a>
-            </motion.div><div className="mt-10 grid max-w-2xl grid-cols-3 gap-3 text-center"><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">11+</div><div className="text-xs text-foreground/60">Skills</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">7+</div><div className="text-xs text-foreground/60">Projects</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">100%</div><div className="text-xs text-foreground/60">Responsive</div></div></div>
+            </motion.div>
+
+            <div className="mt-10 grid max-w-2xl grid-cols-3 gap-3 text-center">
+              <div className="border border-border bg-card p-4">
+                <div className="text-2xl font-bold">14+</div>
+                <div className="text-xs text-foreground/60">Skills</div>
+              </div>
+              <div className="border border-border bg-card p-4">
+                <div className="text-2xl font-bold">8+</div>
+                <div className="text-xs text-foreground/60">Projects</div>
+              </div>
+              <div className="border border-border bg-card p-4">
+                <div className="text-2xl font-bold">100%</div>
+                <div className="text-xs text-foreground/60">Responsive</div>
+              </div>
+            </div>
           </div>
 
           <motion.div

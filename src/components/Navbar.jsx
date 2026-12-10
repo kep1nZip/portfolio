@@ -6,8 +6,11 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 const navItems = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
+  { name: "Experience", href: "#experience" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
+  { name: "UI/UX", href: "#uiux" },
+  { name: "Certificates", href: "#certificates" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -35,7 +38,7 @@ export const Navbar = () => {
           <span className="text-primary">kep1n</span><span>.zip</span>
         </a>
 
-        <div className="hidden items-center gap-7 md:flex">
+        <div className="hidden items-center gap-6 lg:flex">
           {navItems.map((item) => (
             <a
               key={item.name}
@@ -51,7 +54,7 @@ export const Navbar = () => {
         <button
           type="button"
           onClick={() => setIsMenuOpen((prev) => !prev)}
-          className="rounded-full p-2 text-foreground md:hidden"
+          className="rounded-full p-2 text-foreground lg:hidden"
           aria-label={isMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={isMenuOpen}
         >
@@ -60,11 +63,11 @@ export const Navbar = () => {
 
         <div
           className={cn(
-            "fixed inset-0 flex flex-col items-center justify-center bg-background/95 backdrop-blur-xl transition-opacity md:hidden",
+            "fixed inset-0 flex flex-col items-center justify-center bg-background/95 backdrop-blur-xl transition-opacity lg:hidden",
             isMenuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
           )}
         >
-          <div className="flex flex-col items-center gap-7">
+          <div className="flex flex-col items-center gap-6">
             {navItems.map((item) => (
               <a
                 key={item.name}
