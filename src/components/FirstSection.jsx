@@ -54,7 +54,7 @@ export const FirstSection = () => {
               >
                 Download CV
               </a>
-            </motion.div><div className="mt-10 grid max-w-2xl grid-cols-3 gap-3 text-center"><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">11+</div><div className="text-xs text-foreground/60">Skills</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">6+</div><div className="text-xs text-foreground/60">Projects</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">100%</div><div className="text-xs text-foreground/60">Responsive</div></div></div>
+            </motion.div><div className="mt-10 grid max-w-2xl grid-cols-3 gap-3 text-center"><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">11+</div><div className="text-xs text-foreground/60">Skills</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">7+</div><div className="text-xs text-foreground/60">Projects</div></div><div className="border border-border bg-card p-4"><div className="text-2xl font-bold">100%</div><div className="text-xs text-foreground/60">Responsive</div></div></div>
           </div>
 
           <motion.div

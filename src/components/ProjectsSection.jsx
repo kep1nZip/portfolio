@@ -3,6 +3,14 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Telkom University LMS Custom UI",
+    description: "A zero-dependency, client-side glassmorphism UI overhaul and productivity suite for Telkom University's Moodle LMS (CeLOE), featuring a live deadline scanner, Alt+K command palette, Pomodoro timer, and Web Audio API ambient synth.",
+    image: "/projects/project7.png",
+    tags: ["JavaScript", "CSS3", "HTML5", "Web Audio API"],
+    demoUrl: "https://telkom-university-lms-custom-ui.pages.dev/",
+    githubUrl: "https://github.com/kep1nZip/telkom-university-lms-custom-ui",
+  },
+  {
     title: "MyKafe",
     description: "A modern café website focused on warmth, visual hierarchy, smooth interaction, and a consistent user experience.",
     image: "/projects/project4.png",
